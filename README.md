@@ -14,7 +14,7 @@ A partir da **2.1.1**, o Lume consulta o GitHub em segundo plano ao abrir. Se ho
 
 O download só começa ao confirmar **Atualizar e reiniciar**. O Lume confere o SHA-256 e a versão do executável, guarda um backup `.bak` na pasta atual e reabre na Home. As abas abertas não são restauradas.
 
-- **Na 2.1.0**, clique em **Atualizações** na barra lateral para obter a nova versão.
+- **Na 2.1.0 ou 2.1.1**, clique em **Atualizações** na barra lateral. Se a consulta falhar, use o download direto acima. A partir da **2.1.2**, o Lume usa o arquivo SHA-256 da publicação para identificar a versão mais recente, inclusive em redes onde a cota de consultas da API do GitHub se esgotou.
 - **Na 2.0.2 e anteriores**, feche o Lume e substitua apenas **Lume.exe** na pasta atual. Suas preferências serão mantidas.
 
 [Notas da versão mais recente](https://github.com/lucascaetano/Lume-Downloads/releases/latest) · [Histórico de versões](https://github.com/lucascaetano/Lume-Downloads/releases) · [SHA-256 do executável](https://github.com/lucascaetano/Lume-Downloads/releases/latest/download/Lume.exe.sha256)
