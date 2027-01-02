@@ -2,7 +2,7 @@
 
 Explorador de arquivos portátil com abas, dois painéis, busca no PC e navegação em ZIPs.
 
-**Versão estável [2.18.0](https://github.com/lucascaetano/Lume-Downloads/releases/tag/v2.18.0)** · Retomada segura de transferências pendentes, diagnóstico de arquivos em uso e melhorias em conflitos, andamento, busca e prévia.
+**Versão estável [2.19.0](https://github.com/lucascaetano/Lume-Downloads/releases/tag/v2.19.0)** · Abas reordenáveis, prévia com faixa de fotos, renomeação no próprio item e dois painéis redimensionáveis.
 
 ## [Baixar Lume.exe](https://github.com/lucascaetano/Lume-Downloads/releases/latest/download/Lume.exe) · [Baixar ZIP portátil](https://github.com/lucascaetano/Lume-Downloads/releases/latest/download/Lume-portatil.zip)
 
@@ -25,7 +25,7 @@ O download só começa ao confirmar **Atualizar e reiniciar**. O Lume confere o 
 
 Na pasta do arquivo, execute `Get-FileHash .\Lume.exe -Algorithm SHA256` no PowerShell e compare o resultado com o SHA-256 da mesma versão. O executável não tem assinatura digital de editor.
 
-| [Arquivo da versão 2.18.0](https://github.com/lucascaetano/Lume-Downloads/releases/tag/v2.18.0) | SHA-256 |
+| [Arquivo da versão 2.19.0](https://github.com/lucascaetano/Lume-Downloads/releases/tag/v2.19.0) | SHA-256 |
 |---|---|
-| [Lume.exe](https://github.com/lucascaetano/Lume-Downloads/releases/download/v2.18.0/Lume.exe) | `67E130AD0F1952F17CE493B5098139D3899FF41BE7169C1AD5960685597C6B5B` |
-| [Lume-portatil.zip](https://github.com/lucascaetano/Lume-Downloads/releases/download/v2.18.0/Lume-portatil.zip) | `2758698BB7914C7F7B639FE77769D05F2CC37581760400B5C7CCD947947E7F03` |
+| [Lume.exe](https://github.com/lucascaetano/Lume-Downloads/releases/download/v2.19.0/Lume.exe) | `505F1B01448057CA1858794C631A9C0C1C25077E3E21F10A53968FA14E23E1E7` |
+| [Lume-portatil.zip](https://github.com/lucascaetano/Lume-Downloads/releases/download/v2.19.0/Lume-portatil.zip) | `91B2D27158C9BD424E10F48857B8CEC58EEE4BF3AC29B5D7F3D728DEC8B3C850` |
